@@ -1,0 +1,8 @@
+
+D:/Task03_Liver/
+D:/Monai/LiverData/
+*.nii
+*.nii.gz
+*.pth
+__pycache__/
+*.ipynb_checkpoints/
